@@ -91,7 +91,7 @@ The tests use stand-ins for Supabase Auth, OpenAI and LinkedIn, because real key
 
 | Check | Date | Result |
 |---|---|---|
-| Sign in through Supabase Auth | | |
-| Rewrite with OpenAI | | |
-| Connect LinkedIn and publish one post | | |
-| Daily job on the deployed server | | |
+| Sign in through Supabase Auth |23 Dec 2026 |Passed — Successfully logged in to deployed Redraft application. |
+| Rewrite with OpenAI |23 Dec 2026 |Passed — Successfully generated an AI-written draft using gpt-6-luna. |
+| Connect LinkedIn and publish one post |— |Not tested — LinkedIn OAuth and publishing integration pending. |
+| Daily job on the deployed server |— |Not tested — LinkedIn OAuth and publishing integration pending. |
