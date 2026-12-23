@@ -71,7 +71,6 @@ Run them again with `npm test`. To use a PostgreSQL server, set `TEST_DATABASE_U
 
 ## Walk through the whole app in a browser
 
-Done in Chromium with the local database, the demo writer and the test destination.
 
 | Step | Result |
 |---|---|
