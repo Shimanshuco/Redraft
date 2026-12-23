@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+/* Colours come from an editor's desk: ink, paper and the light blue proofreading pencil. */
+@theme {
+  --font-sans: 'Source Sans 3 Variable', 'Segoe UI', sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Segoe UI', sans-serif;
+
+  --color-ink: #17324d;
+  --color-muted: #536879;
+  --color-desk: #edf2f5;
+  --color-line: #d3dee6;
+  --color-pencil: #8fd3e8;
+  --color-pencil-soft: #dff2f8;
+  --color-action: #0f6785;
+  --color-action-dark: #0b4f67;
+  --color-approve: #1c7349;
+  --color-approve-soft: #e0f2e8;
+  --color-correct: #b83227;
+  --color-correct-soft: #fbe7e4;
+  --color-wait: #855700;
+  --color-wait-soft: #fcefd0;
+}
+
+@layer base {
+  body {
+    @apply bg-desk font-sans text-base text-ink antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display font-semibold tracking-tight;
+    text-wrap: balance;
+  }
+  button:not(:disabled), select, summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-action);
+    outline-offset: 2px;
+  }
+  dialog::backdrop {
+    background: rgb(23 50 77 / 0.45);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

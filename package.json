@@ -1,0 +1,14 @@
+{
+  "name": "linkedin-content-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Collects permitted LinkedIn posts, rewrites them with AI and publishes them after human approval",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "test": "npm test --prefix backend && npm test --prefix frontend",
+    "build": "npm run build --prefix frontend"
+  },
+  "devDependencies": { "concurrently": "^10.1.0" }
+}

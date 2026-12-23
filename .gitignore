@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.data/
+
+# never commit real keys, only the .env.example files
+.env
+.env.local
+.env.production
+
+*.log
+.DS_Store
+.vercel
